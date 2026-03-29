@@ -1,4 +1,3 @@
-# supernatural-bloody-mary-game
 # 🩸 Supernatural: Bloody Mary (Python Game)
 Interactive game inspired by the "Bloody Mary" episode of Supernatural.
 
@@ -10,7 +9,7 @@ Interactive game inspired by the "Bloody Mary" episode of Supernatural.
 3. Extract the files
 4. In the terminal, run:
 
-python bloodymaryh.py
+python bloodymary.py
 
 ## 🎮 What's in the game
 - Choices that affect the ending
